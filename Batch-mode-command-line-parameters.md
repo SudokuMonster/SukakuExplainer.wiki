@@ -1,7 +1,9 @@
+To see command line syntax for your version, run the following command
 ```
 java -cp /home/mladen/git/SukakuExplainer/SukakuExplainer.jar diuf.sudoku.test.serate --man
 ```
 ***
+At the time of writing this manual, the following parameters are supported and are described below.
 ```
 NAME
   serate - Sudoku Explainer command line rating
