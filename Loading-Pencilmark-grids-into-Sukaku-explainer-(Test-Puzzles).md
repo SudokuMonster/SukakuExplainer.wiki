@@ -1,5 +1,5 @@
 ## Uncovered cell:
-Sukaku Explainer considers a cell uncovered if:
+When loading the puzzle, Sukaku Explainer considers a cell uncovered if:
 1. The cell that has only a single candidate
 1. The candidate is _not present in any_ of the 20-peer cells
 
