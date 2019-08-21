@@ -1,4 +1,11 @@
-## Uncovered cell:
+## Links to page sections:
+[Uncovered cell](#Uncovered-cell)
+
+[Examples of correct and incorrect loading:](#Examples-of-correct-and-incorrect-loading)
+
+[Test puzzles](#Test-puzzles)
+
+## [Uncovered cell:](Uncovered-cell)
 When loading the puzzle, Sukaku Explainer considers a cell uncovered (solved) if:
 1. The cell that has only a single candidate
 2. The candidate is not present in any_ of the 20-peer cells
@@ -7,7 +14,7 @@ On the GUI (default settings), a solved (uncovered) cell will appear in black la
 
 A covered (unsolved) cell would appear in the GUI (default settings) with a small grey font. These cells regardless of the number of candidates in them are considered unsolved and will be targeted by Sukaku explainer to advance the solution towards uncovering (solving) them all.
 
-## Examples of correct and incorrect loading:
+## [Examples of correct and incorrect loading:](Examples-of-correct-and-incorrect-loading)
 consider the following Pencimark grid:
 
 ```
@@ -60,7 +67,7 @@ All cells appear in grey showing that we have 81 covered (unsolved) cells. The S
 
 where is it goes for single in r1c3
 
-## Test puzzles
+## [Test puzzles](Test-puzzles)
 
 The following puzzle should have a rating of 12.0/12.0/11.8
 ```
