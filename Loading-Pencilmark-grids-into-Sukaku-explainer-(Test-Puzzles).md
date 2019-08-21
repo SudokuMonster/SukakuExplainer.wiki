@@ -1,14 +1,14 @@
 ## Links to page sections:
-[Uncovered cell](#Uncovered-cell)
+[Uncovered (solved) cell](#Uncovered-cell)
 
 [Examples of correct and incorrect loading:](#Examples-of-correct-and-incorrect-loading)
 
 [Test puzzles](#Test-puzzles)
 
-## [Uncovered cell:](Uncovered-cell)
+## [Uncovered (solved) cell:](Uncovered-cell)
 When loading the puzzle, Sukaku Explainer considers a cell uncovered (solved) if:
 1. The cell that has only a single candidate
-2. The candidate is not present in any_ of the 20-peer cells
+2. The candidate is not present in any of the 20-peer cells (the candidate is not present in any other cell sharing a row, column or box with our uncovered cell)
 
 On the GUI (default settings), a solved (uncovered) cell will appear in black large font. A complete solution will result in having 81 uncovered (solved) cells and that is the target of Sukaku explainer solving pathway.
 
