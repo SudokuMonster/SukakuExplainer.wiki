@@ -1,7 +1,64 @@
 ## Uncovered cell:
-When loading the puzzle, Sukaku Explainer considers a cell uncovered if:
+When loading the puzzle, Sukaku Explainer considers a cell uncovered (solved) if:
 1. The cell that has only a single candidate
-1. The candidate is _not present in any_ of the 20-peer cells
+2. The candidate is not present in any_ of the 20-peer cells
+
+On the GUI (default settings), a solved (uncovered) cell will appear in black large font. A complete solution will result in having 81 uncovered (solved) cells and that is the target of Sukaku explainer solving pathway.
+
+A covered (unsolved) cell would appear in the GUI (default settings) with a small grey font. These cells regardless of the number of candidates in them are considered unsolved and will be targeted by Sukaku explainer to advance the solution towards uncovering (solving) them all.
+
+## Examples of correct and incorrect loading:
+consider the following Pencimark grid:
+
+```
++----------+----------+----------+
+| 9  8  1  | 7  3  6  | 2  4  5  |
+| 7  3  5  | 4  9  2  | 6  1  8  |
+| 4  2  6  | 1  5  8  | 3  9  7  |
++----------+----------+----------+
+| 1  4  2  | 6  8  5  | 7  3  9  |
+| 3  6  7  | 9  4  1  | 5  8  2  |
+| 8  5  9  | 3  2  7  | 4  6  1  |
++----------+----------+----------+
+| 2  1  8  | 5  6  4  | 9  7  3  |
+| 6  7  3  | 2  1  9  | 8  5  4  |
+| 5  9  4  | 8  78 3  | 1  2  6  |
++----------+----------+----------+
+```
+
+The following is an image of how the above grid should load:
+
+![Correct loading](https://i.imgur.com/CEb1B0m.png)
+
+The cells with small grey numbers are considered covered (Unsolved) cells and the cells with Big black numbers are considered uncovered (solved) cells, Sukaku explainer will target the unsolved cells in an attempt to advance to complete resolution where all cells are uncovered (solved).
+
+The correct action that would follow if the grid was loaded correctly is r4c5 single. This can be illustrated in the next image:
+
+![Correct loading Step](https://i.imgur.com/mhcZplj.png)
+
+### The following are incorrect examples of Pencilmark grid loading of the same grid:
+
+![Incorrect loading 01](https://i.imgur.com/TQfVhCa.png)
+
+The above image illustrates that all cells are uncovered (solved). This is shows a complete resolution (solution) and therefore Sukaku explainer will not take any further action and reports that the puzzle is solved
+
+![incorrect loading 02](https://i.imgur.com/FCmNNnf.png)
+
+The above image illustrates another example of incorrect loading where r4c5 and r9c4 are considered uncovered (solved) therefore clearing 8 in r9c5 leaving r9c5 as the only covered (unsolved) cell remaining. The following would be Sukaku explainers next solving step:
+
+![Incorrect loading 02 Step](https://i.imgur.com/l3BA8JI.png)
+
+Where it targets that covered (unsolved) cell and reports a single in r9c5
+
+The next image illustrates the failure of identifying uncovered (solved cells):
+
+![incorrect loading 03](https://i.imgur.com/dwDzsoh.png)
+
+All cells appear in grey showing that we have 81 covered (unsolved) cells. The Sukaku explainer next solving step would be:
+
+![incorrect loading 03 step](https://i.imgur.com/wpMzROl.png) 
+
+where is it goes for single in r1c3
 
 ## Test puzzles
 
