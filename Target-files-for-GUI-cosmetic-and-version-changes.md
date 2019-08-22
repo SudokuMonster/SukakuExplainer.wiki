@@ -14,6 +14,7 @@ Also look at:
 ```
 ## In Aboutdialog.java
 ```
+44: this.setTitle("Sudoku Explainer - About"); to Sukaku
 69: 2007 to 2019 (current year)
 72: Sudoku to Sukaku
 94: Licence informaion
