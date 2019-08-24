@@ -31,7 +31,7 @@ Also look at:
 ```
 May require update (similar to serate.java)
 ```
-## In Read.md.html
+## In Readme.md.html
 ```
 General release changes (look at man document too)
 ```
