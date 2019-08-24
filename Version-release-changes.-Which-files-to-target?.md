@@ -23,3 +23,15 @@ Also look at:
 ```
 3: Sudoku to Sukaku
 ```
+## In serate.java
+```
+15: public class serate { (Version and man document updated)
+```
+## In SukakuExplainer.html
+```
+May require update (similar to serate.java)
+```
+## In Read.md.html
+```
+General release changes (look at man document too)
+```
