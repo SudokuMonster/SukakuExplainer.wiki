@@ -1,3 +1,4 @@
+# Summary
 ```
 1.0: Last value in block, row or column
 1.2: Hidden Single in block
@@ -25,3 +26,17 @@
 9.0 - 10.0: Dynamic Forcing Chains (+)
 > 9.5: Nested Forcing Chains 
 ```
+# Details
+Difficulty ratings are represented by a positive number rounded to the tenths digit.
+Rating is formed by
+- _Base difficulty_ for the used technique.
+- _Complexity modifier_ accounting for details within the used technique.
+- _Preceding technique modifier_ accounting for relationship between currently used technique and the technique from the preceding step.
+
+In addition to the rating number, a _rating ordering attribute_ is used to distinguish the preferred technique within the possible techniques that evaluate to the exactly same rating number.
+
+After resolving particular cell to particular value, direct eliminations of the potential values for all 20 cells that share the same Row/Column/Box are always applied and not considered as solving technique.
+## GUI
+The hints in GUI are given in ascending order considering the above rules.
+## Batch processing
+The top technique is automatically chosen and applied until the solution is found.
