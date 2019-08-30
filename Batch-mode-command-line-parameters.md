@@ -1,20 +1,21 @@
 To see command line syntax for your version, run the following command
 ```
-java -cp /home/mladen/git/SukakuExplainer/SukakuExplainer.jar diuf.sudoku.test.serate --man
+java -cp SukakuExplainer.jar diuf.sudoku.test.serate --man
 ```
 ***
 At the time of writing this manual, the following parameters are supported. At the end, an example command that demonstrates formatting syntax is given.
 ```
 NAME
-  serate - Sudoku Explainer command line rating
+  serate - Sukaku Explainer / Sudoku Explainer command line rating
 
 SYNOPSIS
   serate [--diamond] [--after=FORMAT] [--before=FORMAT] [--format=FORMAT]
     [--input=FILE] [--output=FILE] [--pearl] [--start=FORMAT] [--threads=N] [puzzle ...]
 
 DESCRIPTION
-  serate is a Sudoku Explainer command line entry point that rates one or more
-  input puzzles.  If an --input=FILE option is specified then 81-character puzzle
+  serate is a Sukaku Explainer command line entry point that rates one or more
+  input puzzles.  It is currently backward-compatible  with serate v1.2.1
+  If an --input=FILE option is specified then 81-character puzzle
   strings are read from that file, otherwise if 81-character puzzle operands are
   not specified the puzzles are read from the standard input.  If an --output=FILE
   option is specified then the output is written to that file, otherwise output
@@ -38,6 +39,8 @@ OPTIONS
       The default format is %r/%p/%d.  The format conversions are:
         %d  The diamond rating.  This is the highest ER of the methods leading
             to the first candidate elimination. (F)
+        %D  The diamond rating technique name.  This is the name of technique with highest rating of the methods leading
+            to the first candidate elimination. (F)
         %e  The elapsed time to rate the puzzle. (AF)
         %h  The long step description in multi-line HTML format. (A)
         %g  The input puzzle line. (SBAF)
@@ -48,10 +51,20 @@ OPTIONS
         %n  The input puzzle ordinal, counting from 1. (SF)
         %p  The pearl rating.  This is the highest ER of the methods leading
             to the first cell placement. (F)
+        %P  The pearl rating technique name.  This is the name of 1st technique with highest
+             rating of the methods leading to the first cell placement. (F)
         %r  The puzzle rating.  This is the highest ER of the methods leading
             to the puzzle solution. (AF)
+        %R  The puzzle highest rating technique name.  This is the name of 1st technique with
+             highest ER of the methods leading to the puzzle solution. (AF)
         %s  The short step description. (A)
+        %S  The puzzle highest rating technique shortened name.  This is the SHORT name of 1st technique with
+             highest ER of the methods leading to the puzzle solution. (AF)
         %t  The tab character. (SBAF)
+        %T  The pearl rating technique shortened name.  This is the SHORT name of 1st technique with highest
+             rating of the methods leading to the first cell placement. (F)
+        %U  The diamond rating technique shortened name.  This is the SHORT name of technique with highest rating of the methods leading
+            to the first candidate elimination. (F)
         %%  The % character.
   -h, --html
       List detailed info in html.
@@ -73,25 +86,47 @@ OPTIONS
       Print the Sudoku Explainer (serate) version and exit.
 
 INVOCATION
+
   java -Xrs -Xmx500m -cp SudokuExplainer.jar diuf.sudoku.test.serate ...
 
+EXAMPLES
+
+  Note: % must be entered as %% in windows .bat files and shortcut commands.
+
+  To rate a single or a group of puzzle(s):
+  java.exe -Xrs -Xmx500m -cp SukakuExplainer.jar diuf.sudoku.test.serate --format="%g ED=%r/%p/%d" --input=puzzles.txt --output=puzzles.rated.txt
+
+  To display all supported format parameters (at the time of writing this document):
+  java -Xrs -Xmx1g -cp SukakuExplainer.jar diuf.sudoku.test.serate \
+  --format="--format%l%%d: %d%l%%D: %D%l%%e: %e%l%%g: %g%l%%i: %i%l%%n: %n%l%%p: %p%l%%P: %P%l%%r: %r%l%%R: %R%l%%S: %S%l%%T: %T%l%%U: %U%l--- end of final section ---" \
+  --start="--start%l%%g: %g%l%%i: %i%l%%m: %m%l%%M:%l%M%l%%n: %n%l--- end of start section ---" \
+  --before="--before%l%%g: %g%l%%i: %i%l%%m: %m%l%%M:%l%M%l--- end of before section ---" \
+  --after="--after%l%%e: %e%l%%h:%l%h%l%%g: %g%l%%i: %i%l%%m: %m%l%%M:%l%M%l%%r: %r%l%%R: %R%l%%s: %s%l--- end of after section ---" \
+  --input=my_input_file.txt --output=- --threads=0 > my_output_file.txt
+  
+  To display man document:
+  java -cp SukakuExplainer/SukakuExplainer.jar diuf.sudoku.test.serate --man
+
 SEE ALSO
-  SudokuExplainer(1), sudoku(1)
+  SudokuExplainer(1), sudoku(1),
+  https://github.com/SudokuMonster/SukakuExplainer/wiki/Batch-mode-command-line-parameters
+  https://github.com/SudokuMonster/SukakuExplainer
+  
 
 IMPLEMENTATION
-  version     serate 1.2.1.6 (Sudoku Explainer) 2019-08-16
+  version     serate 1.3.0.1 (Sukaku Explainer) 2019-08-30
   author      Nicolas Juillerat
-  copyright   Copyright (c) 2006-2009 Nicolas Juillerat
+  copyright   Copyright (c) 2006-2019 Nicolas Juillerat
   license     Lesser General Public License (LGPL)
 ```
 The following command demonstrates all supported format parameters (at the time of writing this document).
 ***
 ```
-java -Xrs -Xmx1g -cp /home/mladen/git/SukakuExplainer/SukakuExplainer.jar diuf.sudoku.test.serate \
---format="--format%l%%d: %d%l%%e: %e%l%%g: %g%l%%i: %i%l%%n: %n%l%%p: %p%l%%r: %r%l--- end of final section ---" \
+java -Xrs -Xmx1g -cp SukakuExplainer.jar diuf.sudoku.test.serate \
+--format="--format%l%%d: %d%l%%D: %D%l%%e: %e%l%%g: %g%l%%i: %i%l%%n: %n%l%%p: %p%l%%P: %P%l%%r: %r%l%%R: %R%l%%S: %S%l%%T: %T%l%%U: %U%l--- end of final section ---" \
 --start="--start%l%%g: %g%l%%i: %i%l%%m: %m%l%%M:%l%M%l%%n: %n%l--- end of start section ---" \
 --before="--before%l%%g: %g%l%%i: %i%l%%m: %m%l%%M:%l%M%l--- end of before section ---" \
---after="--after%l%%e: %e%l%%h:%l%h%l%%g: %g%l%%i: %i%l%%m: %m%l%%M:%l%M%l%%r: %r%l%%s: %s%l--- end of after section ---" \
+--after="--after%l%%e: %e%l%%h:%l%h%l%%g: %g%l%%i: %i%l%%m: %m%l%%M:%l%M%l%%r: %r%l%%R: %R%l%%s: %s%l--- end of after section ---" \
 --input=my_input_file.txt --output=- --threads=0 > my_output_file.txt
 ```
 ***
