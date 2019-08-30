@@ -56,7 +56,7 @@ OPTIONS
         %r  The puzzle rating.  This is the highest ER of the methods leading
             to the puzzle solution. (AF)
         %R  The puzzle highest rating technique name.  This is the name of 1st technique with
-             highest ER of the methods leading to the puzzle solution. (AF)
+             highest ER of the methods leading to the puzzle solution. (F)
         %s  The short step description. (A)
         %S  The puzzle highest rating technique shortened name.  This is the SHORT name of 1st technique with
              highest ER of the methods leading to the puzzle solution. (AF)
@@ -101,7 +101,7 @@ EXAMPLES
   --format="--format%l%%d: %d%l%%D: %D%l%%e: %e%l%%g: %g%l%%i: %i%l%%n: %n%l%%p: %p%l%%P: %P%l%%r: %r%l%%R: %R%l%%S: %S%l%%T: %T%l%%U: %U%l--- end of final section ---" \
   --start="--start%l%%g: %g%l%%i: %i%l%%m: %m%l%%M:%l%M%l%%n: %n%l--- end of start section ---" \
   --before="--before%l%%g: %g%l%%i: %i%l%%m: %m%l%%M:%l%M%l--- end of before section ---" \
-  --after="--after%l%%e: %e%l%%h:%l%h%l%%g: %g%l%%i: %i%l%%m: %m%l%%M:%l%M%l%%r: %r%l%%R: %R%l%%s: %s%l--- end of after section ---" \
+  --after="--after%l%%e: %e%l%%h:%l%h%l%%g: %g%l%%i: %i%l%%m: %m%l%%M:%l%M%l%%r: %r%l%%s: %s%l--- end of after section ---" \
   --input=my_input_file.txt --output=- --threads=0 > my_output_file.txt
   
   To display man document:
