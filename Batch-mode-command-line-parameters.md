@@ -282,11 +282,17 @@ Chain 15: <b>If D6 contains the value 6, then F3 cannot contain the value 2</b> 
 --- end of after section ---
 --format
 %d: 11.8
+%D: Dynamic Contradiction Forcing Chains (+ Dynamic Forcing Chains)
 %e: 10m19s
 %g: 98.7.....7.....6....6.5.....4...5.3...79..5......2...1..85..9......1...4.....3.2.;11.90;11.90;11.80;GP;champagne dry;1;22;
 %i: 981736245735492618426158397142685739367941582859327461218564973673219854594873126
 %n: 1
 %p: 11.9
+%P: Dynamic Contradiction Forcing Chains (+ Dynamic Forcing Chains)
 %r: 11.9
+%R: Dynamic Contradiction Forcing Chains (+ Dynamic Forcing Chains)
+%S: DCFC+DFC
+%T: DCFC+DFC
+%U: DCFC+DFC
 --- end of final section ---
 ```
