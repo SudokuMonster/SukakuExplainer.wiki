@@ -1,37 +1,16 @@
-## In SukakuFrame.java
+## Manual changes in Settings.java
 ```
-313: Sudoku to Sukaku
+public final static int VERSION = 1;
+public final static int REVISION = 3;
+public final static String SUBREV = ".0.1";
+public final static String releaseDate = "2019-08-30";
+public final static String releaseYear = "2019";
+public final static String releaseLicence = "Lesser General Public License";
+public final static String releaseLicenceMini = "LGPL";
+public final static String releaseLicenceVersion = "2.1";
 ```
-## In Settings.java
+## Automatic changes in files:
 ```
-19: .1.5 to .1.6 (or most recent version)
-```
-Also look at:
-```
-    public final static int VERSION = 1;
-    public final static int REVISION = 2;
-    public final static String SUBREV = ".1.6";
-```
-## In Aboutdialog.java
-```
-44: this.setTitle("Sudoku Explainer - About"); to Sukaku
-69: 2007 to 2019 (current year)
-72: Sudoku to Sukaku
-94: Licence informaion
-```
-## In Welcome.html
-```
-3: Sudoku to Sukaku
-```
-## In serate.java
-```
-15: public class serate { (Version and man document updated)
-```
-## In SukakuExplainer.html
-```
-May require update (similar to serate.java)
-```
-## In Readme.md.html
-```
-General release changes (look at man document too)
+Aboutdialog.java
+serate.java
 ```
