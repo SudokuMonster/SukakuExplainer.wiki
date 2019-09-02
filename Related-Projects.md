@@ -7,6 +7,9 @@
 [https://github.com/blindlf/SudokuExplainer](https://github.com/blindlf/SudokuExplainer) targets some mouse use issues. Not implemented here.
 ***
 
-[https://github.com/Itsukara/SudokuExplainerPlus](https://github.com/Itsukara/SudokuExplainerPlus) adds an undo button. Not implemented here.
+[https://github.com/Itsukara/SudokuExplainerPlus](https://github.com/Itsukara/SudokuExplainerPlus) adds an undo button. 
+This has been incorporated into the repository at [https://github.com/blindlf/SudokuExplainer](https://github.com/blindlf/SudokuExplainer) which also adds mouse related bug fixes, GUI cell masks and highlighting improvements.
+
+Update: These improvements have been included in this project and should appear in releases after v1.3.0.1
 ***
 [https://sites.google.com/site/sefixshare/files](https://sites.google.com/site/sefixshare/files) contains several fixes discussed [here](http://forum.enjoysudoku.com/post204072.html#p204072). Not implemented here.
