@@ -12,4 +12,4 @@ This has been incorporated into the repository at [https://github.com/blindlf/Su
 
 Update: These improvements have been included in this project and should appear in releases after v1.3.0.1
 ***
-[https://sites.google.com/site/sefixshare/files](https://sites.google.com/site/sefixshare/files) contains several fixes discussed [here](http://forum.enjoysudoku.com/post204072.html#p204072). Not implemented here.
+lksudoku's repository [https://sites.google.com/site/sefixshare/files](https://sites.google.com/site/sefixshare/files) contains several fixes discussed [here](http://forum.enjoysudoku.com/post204072.html#p204072). You can find a summary of changes made [here](https://github.com/SudokuMonster/SukakuExplainer/wiki/lksudoku-SE-fixes). The fixes for BUG, UL/UR loop detection and UR/UL type 3 detection have been implemented in Sukaku Explainer. Initial testing with the Chaining sorting/detection fix showed that some bugs persisted and therefore was not implemented. The serate enhancements have not been implemented.
