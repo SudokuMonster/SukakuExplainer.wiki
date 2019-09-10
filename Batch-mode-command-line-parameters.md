@@ -114,7 +114,7 @@ SEE ALSO
   
 
 IMPLEMENTATION
-  version     serate 1.3.0.1 (Sukaku Explainer) 2019-08-30
+  version     serate 1.3.0.2 (Sukaku Explainer) 2019-09-08
   author      Nicolas Juillerat
   copyright   Copyright (c) 2006-2019 Nicolas Juillerat
   license     Lesser General Public License (LGPL)
