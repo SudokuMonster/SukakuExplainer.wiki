@@ -4,7 +4,9 @@
 [Serate](http://gsf.cococlyde.org/download/sudoku) - a modification for batch processing done by [Glenn Fowler](http://gsf.cococlyde.org/home) for the purposes of the [Patterns Game](http://forum.enjoysudoku.com/patterns-game-t6290.html). Included in this project.
 ***
 
-[https://github.com/blindlf/SudokuExplainer](https://github.com/blindlf/SudokuExplainer) targets some mouse use issues. Not implemented here.
+[https://github.com/blindlf/SudokuExplainer](https://github.com/blindlf/SudokuExplainer) targets some mouse use issues in addition to some GUI improvements. This repository incorporated [https://github.com/Itsukara/SudokuExplainerPlus](https://github.com/Itsukara/SudokuExplainerPlus) which adds and Undo button.
+
+Update: These improvements have been included in this project and should appear in releases after v1.3.0.1
 ***
 
 [https://github.com/Itsukara/SudokuExplainerPlus](https://github.com/Itsukara/SudokuExplainerPlus) adds an undo button. 
