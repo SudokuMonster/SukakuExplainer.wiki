@@ -59,7 +59,7 @@ OPTIONS
              highest ER of the methods leading to the puzzle solution. (F)
         %s  The short step description. (A)
         %S  The puzzle highest rating technique shortened name.  This is the SHORT name of 1st technique with
-             highest ER of the methods leading to the puzzle solution. (AF)
+             highest ER of the methods leading to the puzzle solution. (F)
         %t  The tab character. (SBAF)
         %T  The pearl rating technique shortened name.  This is the SHORT name of 1st technique with highest
              rating of the methods leading to the first cell placement. (F)
