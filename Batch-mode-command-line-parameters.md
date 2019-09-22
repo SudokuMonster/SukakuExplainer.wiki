@@ -80,8 +80,24 @@ OPTIONS
       Terminate rating if the puzzle is not a pearl.
   -s, --start=FORMAT
       Format the output before each puzzle according to FORMAT. Default is empty.
-  -t, --threads
+  -t, --threads=N
       Maximal degree of parrallelism. Default 0=auto. 1=no parallelism; -1=unlimited
+  -N, --revisedRating=N
+      Revised rating scheme. Default 0=disabled. 1=enabled
+  -B, --batch=N
+      Batch solving. Default 0=disabled.
+                             1=Apply all available hints that have the lowest rating
+                             2=Apply all available hints with rating lower than maximum puzzle rating
+  -~, --techs=TECHSTRING
+      Specific techniques only, set which techniques to use
+      the techniques string TECHSTRING is a string consisting of the letters '0' and '1',
+      where '1' means the technique should be used and '0' means it should not be used
+      To see which technique is in which letter, and how many techniques are
+      there, just type --techs= without any string after the = in TECHSTRING
+  -T, --totalTime
+      The time required to process all puzzles parsed to standard output
+  -S, --showArguments
+      Show parameters used
   -V, --version
       Print the Sudoku Explainer (serate) version and exit.
 
