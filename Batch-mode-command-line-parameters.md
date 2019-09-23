@@ -9,8 +9,10 @@ NAME
   serate - Sukaku Explainer / Sudoku Explainer command line rating
 
 SYNOPSIS
-  serate [--diamond] [--after=FORMAT] [--before=FORMAT] [--format=FORMAT]
-    [--input=FILE] [--output=FILE] [--pearl] [--start=FORMAT] [--threads=N] [puzzle ...]
+  serate [--after=FORMAT] [--before=FORMAT] [--format=FORMAT]
+    [--techs=TECHSTRING] [--showArguments] [--start=FORMAT]
+    [--revisedRating=N] [--threads=N] [--totalTime] [--batch=N]
+    [--input=FILE] [--output=FILE] [--pearl] [--diamond] [puzzle ...]
 
 DESCRIPTION
   serate is a Sukaku Explainer command line entry point that rates one or more
