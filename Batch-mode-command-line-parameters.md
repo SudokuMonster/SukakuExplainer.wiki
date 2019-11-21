@@ -12,7 +12,8 @@ SYNOPSIS
   serate [--after=FORMAT] [--before=FORMAT] [--format=FORMAT]
     [--techs=TECHSTRING] [--showArguments] [--start=FORMAT]
     [--revisedRating=N] [--threads=N] [--totalTime] [--batch=N]
-    [--input=FILE] [--output=FILE] [--pearl] [--diamond] [puzzle ...]
+    [--input=FILE] [--output=FILE] [--pearl] [--diamond] 
+    [--islkSudokuBUG=N][--islkSudokuURUL=N][puzzle ...]
 
 DESCRIPTION
   serate is a Sukaku Explainer command line entry point that rates one or more
@@ -130,8 +131,9 @@ EXAMPLES
   java -cp SukakuExplainer/SukakuExplainer.jar diuf.sudoku.test.serate --man
 
   To use Sukaku Explainer to rate puzzles similar to Sudoku Explainer v1.2.1:
-  java.exe -Xrs -Xmx500m -cp SukakuExplainer.jar diuf.sudoku.test.serate --techs=1111111111110110111100101001111111 -U0 
--G0 -t0 --format="%g ED=%r/%p/%d" --input=puzzles.txt --output=puzzles.rated.txt
+  java.exe -Xrs -Xmx500m -cp SukakuExplainer.jar diuf.sudoku.test.serate
+--techs=1111111111110110111100101001111111 -U0 -G0 -t0 --format="%g ED=%r/%p/%d" 
+--input=puzzles.txt --output=puzzles.rated.txt
 
 
 SEE ALSO
