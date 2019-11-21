@@ -68,6 +68,8 @@ OPTIONS
         %U  The diamond rating technique shortened name.  This is the SHORT name of technique with highest rating of the methods leading
             to the first candidate elimination. (F)
         %%  The % character.
+  -G, --islkSudokuBUG=N
+      Enable/disable lkSudoku "Bivalue Universal Grave" bug fix 0=disabled 1=enabled (Default)
   -h, --html
       List detailed info in html.
   -i, --input=FILE
@@ -100,6 +102,8 @@ OPTIONS
       The time required to process all puzzles parsed to standard output
   -S, --showArguments
       Show parameters used
+  -U, --islkSudokuURUL=N
+      Enable/disable lkSudoku Uniqueness bug fix 0=disabled 1=enabled (Default)
   -V, --version
       Print the Sudoku Explainer (serate) version and exit.
 
@@ -124,6 +128,11 @@ EXAMPLES
   
   To display man document:
   java -cp SukakuExplainer/SukakuExplainer.jar diuf.sudoku.test.serate --man
+
+  To use Sukaku Explainer to rate puzzles similar to Sudoku Explainer v1.2.1:
+  java.exe -Xrs -Xmx500m -cp SukakuExplainer.jar diuf.sudoku.test.serate --techs=1111111111110110111100101001111111 -U0 
+-G0 -t0 --format="%g ED=%r/%p/%d" --input=puzzles.txt --output=puzzles.rated.txt
+
 
 SEE ALSO
   SudokuExplainer(1), sudoku(1),
