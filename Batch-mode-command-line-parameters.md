@@ -83,6 +83,8 @@ OPTIONS
       Write output to FILE instead of the standard output.
   -p, --pearl
       Terminate rating if the puzzle is not a pearl.
+  -Q, --isBlocks=N
+      Enable/disable Blocks 0=disabled 1=enabled (Default)
   -s, --start=FORMAT
       Format the output before each puzzle according to FORMAT. Default is empty.
   -t, --threads=N
