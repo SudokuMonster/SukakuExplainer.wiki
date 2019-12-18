@@ -151,7 +151,7 @@ EXAMPLES
 
   To use Sukaku Explainer to rate puzzles similar to Sudoku Explainer v1.2.1:
   java.exe -Xrs -Xmx500m -cp SukakuExplainer.jar diuf.sudoku.test.serate
---techs=1111111111110110111100101001111111 -U0 -G0 -t0 --format="%g ED=%r/%p/%d" 
+--techs=111111010111011011011011000101001111111 -U0 -G0 -t0 --format="%g ED=%r/%p/%d" 
 --input=puzzles.txt --output=puzzles.rated.txt
 
 
