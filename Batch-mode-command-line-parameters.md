@@ -12,8 +12,9 @@ SYNOPSIS
   serate [--after=FORMAT] [--before=FORMAT] [--format=FORMAT]
     [--techs=TECHSTRING] [--showArguments] [--start=FORMAT]
     [--revisedRating=N] [--threads=N] [--totalTime] [--batch=N]
-    [--input=FILE] [--output=FILE] [--pearl] [--diamond] 
-    [--islkSudokuBUG=N][--islkSudokuURUL=N][puzzle ...]
+    [--isBlocks=N] [--isDG=N] [--isWindows=N] [--isX=N]
+    [--isGirandola=N] [--isAsterisk=N] [--isCD=N]		
+    [--input=FILE] [--output=FILE] [--pearl] [--diamond] [puzzle ...]
 
 DESCRIPTION
   serate is a Sukaku Explainer command line entry point that rates one or more
@@ -62,15 +63,13 @@ OPTIONS
              highest ER of the methods leading to the puzzle solution. (F)
         %s  The short step description. (A)
         %S  The puzzle highest rating technique shortened name.  This is the SHORT name of 1st technique with
-             highest ER of the methods leading to the puzzle solution. (F)
+             highest ER of the methods leading to the puzzle solution. (AF)
         %t  The tab character. (SBAF)
         %T  The pearl rating technique shortened name.  This is the SHORT name of 1st technique with highest
              rating of the methods leading to the first cell placement. (F)
         %U  The diamond rating technique shortened name.  This is the SHORT name of technique with highest rating of the methods leading
             to the first candidate elimination. (F)
         %%  The % character.
-  -G, --islkSudokuBUG=N
-      Enable/disable lkSudoku "Bivalue Universal Grave" bug fix 0=disabled 1=enabled (Default)
   -h, --html
       List detailed info in html.
   -i, --input=FILE
@@ -83,19 +82,33 @@ OPTIONS
       Write output to FILE instead of the standard output.
   -p, --pearl
       Terminate rating if the puzzle is not a pearl.
-  -Q, --isBlocks=N
-      Enable/disable Blocks 0=disabled 1=enabled (Default)
   -s, --start=FORMAT
       Format the output before each puzzle according to FORMAT. Default is empty.
   -t, --threads=N
-      Maximal degree of parrallelism. Default 0=auto. 1=no parallelism; -1=unlimited
+      Maximal degree of parallelism. Default 0=auto. 1=no parallelism; -1=unlimited
   -N, --revisedRating=N
       Revised rating scheme. Default 0=disabled. 1=enabled
   -B, --batch=N
       Batch solving. Default 0=disabled.
                              1=Apply all available hints that have the lowest rating
                              2=Apply all available hints with rating lower than maximum puzzle rating
-  -~, --techs=TECHSTRING
+  -D, --isDG=N
+  	Enable/disable Disjoint Group constraints. 0:disable (default), 1:enabled
+  -E, --isCD=N
+  	Enable/disable Center Dot group constraints. 0:disable (default), 1:enabled
+  -G, --islkSudokuBUG=N
+  	Fix to BUG algorithm by lkSudoku. 0=disabled	1=enabled (default)
+  -U, --islkSudokuURUL=NAME
+  	Fix to UR and UL algorithm by lkSudoku. 0=disabled	1=enabled (default)
+  -K, --isAsterisk=N
+  	Enable/disable Asterisk group constraints. 0:disable (default), 1:enabled
+  -P, --FCPlus=N
+  	Control non-trivial implications in FC+ and nested chains	0:default (similar to SE121)
+  																1:More techniques added
+  																2:More techniques added
+  -Q, --isBlocks=N
+  	Enable/disable block(box) constraints. 0:disable (For Latin Square), 1:enabled (default)
+		System.err.println("  -~, --techs=TECHSTRING
       Specific techniques only, set which techniques to use
       the techniques string TECHSTRING is a string consisting of the letters '0' and '1',
       where '1' means the technique should be used and '0' means it should not be used
@@ -103,12 +116,16 @@ OPTIONS
       there, just type --techs= without any string after the = in TECHSTRING
   -T, --totalTime
       The time required to process all puzzles parsed to standard output
+  -R, --isGirandola=N
+  	Enable/disable Girandola group constraints. 0:disable (default), 1:enabled
   -S, --showArguments
       Show parameters used
-  -U, --islkSudokuURUL=N
-      Enable/disable lkSudoku Uniqueness bug fix 0=disabled 1=enabled (Default)
   -V, --version
       Print the Sudoku Explainer (serate) version and exit.
+  -W, --isWindows=N
+  	Enable/disable Windows constraints. 0:disable (default), 1:enabled
+  -X, --isX=N
+  	Enable/disable X diagonal constraints. 0:disable (default), 1:enabled
 
 INVOCATION
 
