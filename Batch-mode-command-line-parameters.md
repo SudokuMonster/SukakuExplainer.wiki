@@ -104,11 +104,11 @@ OPTIONS
   	Enable/disable Asterisk group constraints. 0:disable (default), 1:enabled
   -P, --FCPlus=N
   	Control non-trivial implications in FC+ and nested chains	0:default (similar to SE121)
-  																1:More techniques added
-  																2:More techniques added
+									1:More techniques added
+  									2:More techniques added
   -Q, --isBlocks=N
   	Enable/disable block(box) constraints. 0:disable (For Latin Square), 1:enabled (default)
-		System.err.println("  -~, --techs=TECHSTRING
+  -~, --techs=TECHSTRING
       Specific techniques only, set which techniques to use
       the techniques string TECHSTRING is a string consisting of the letters '0' and '1',
       where '1' means the technique should be used and '0' means it should not be used
