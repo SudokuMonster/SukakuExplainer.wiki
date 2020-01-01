@@ -124,8 +124,8 @@ OPTIONS
   -T, --totalTime
       The time required to process all puzzles parsed to standard output
   -U, --islkSudokuURUL=NAME
-  	  Fix to UR and UL algorithm by lkSudoku. 0=disabled	1=enabled (default)
-		System.err.println("  -~, --techs=TECHSTRING
+      Fix to UR and UL algorithm by lkSudoku. 0=disabled	1=enabled (default)
+  -~, --techs=TECHSTRING
       Specific techniques only, set which techniques to use
       the techniques string TECHSTRING is a string consisting of the letters '0' and '1',
       where '1' means the technique should be used and '0' means it should not be used
@@ -134,9 +134,9 @@ OPTIONS
   -V, --version
       Print the Sudoku Explainer (serate) version and exit.
   -W, --isWindows=N
-  	  Enable/disable Windows constraints. 0:disable (default), 1:enabled
+      Enable/disable Windows constraints. 0:disable (default), 1:enabled
   -X, --isX=N
-  	  Enable/disable X diagonal constraints. 0:disable (default), 1:enabled
+      Enable/disable X diagonal constraints. 0:disable (default), 1:enabled
 
 INVOCATION
 
