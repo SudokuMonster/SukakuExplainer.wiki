@@ -34,7 +34,7 @@ This page **is not** an explanation of the solving techniques, but rather a coll
 
 [**Sudoku Explainer** - a step-by-step Sudoku solver](Sudoku.html)  
 [Sudoku Explainer FAQ](SE121---FAQ)  
-[Equivalence between Naked Sets, Hidden Sets and Fishy patterns](SudokuEquiv.html)  
+[Equivalence between Naked Sets, Hidden Sets and Fishy patterns](SE121---Equivalence-between-Naked-Sets,-Hidden-Sets-and-Fishy-patterns)  
 [Sudoku on **Wikipedia** - The free encyclopedia](http://en.wikipedia.org/wiki/Sudoku)  
 [**Sudoku Susser** - another Sudoku solver](http://www.madoverlord.com/projects/sudoku.t)  
 [**Sudoku Assistant/Solver** - another Sudoku solver (in Javascript)](http://www.stolaf.edu/people/hansonr/sudoku/)  
