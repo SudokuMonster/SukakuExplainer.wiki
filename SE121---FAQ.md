@@ -9,7 +9,7 @@ This page answers frequently asked questions about the [**Sudoku Explainer**](Su
 #### Related pages
 
 [**Sudoku Explainer** - the step-by-step Sudoku solver](Sudoku.html)  
-[Some interesting Sudokus for exploring the solving techniques](InterestingSudokus.html)  
+[Some interesting Sudokus for exploring the solving techniques](SE121---Some-interesting-Sudokus)  
 [Equivalence between Naked Sets, Hidden Sets and Fishy patterns](SE121---Equivalence-between-Naked-Sets,-Hidden-Sets-and-Fishy-patterns
 )  
 [Sudoku on **Wikipedia** - The free encyclopedia](http://en.wikipedia.org/wiki/Sudoku)  
