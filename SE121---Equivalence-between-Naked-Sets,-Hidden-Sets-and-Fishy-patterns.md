@@ -13,7 +13,7 @@ Just to make things clear: "equivalent" is to be taken in the sense "implementab
 #### Related pages
 
 [**Sudoku Explainer** - a step-by-step Sudoku solver](Sudoku.html)  
-[Sudoku Explainer FAQ](FAQ.html)  
+[Sudoku Explainer FAQ](SE121---FAQ)  
 [Some interesting Sudokus for exploring the solving techniques](InterestingSudokus.html)  
 [Sudoku on **Wikipedia** - The free encyclopedia](http://en.wikipedia.org/wiki/Sudoku)  
 [**Sudoku Susser** - another Sudoku solver](http://www.madoverlord.com/projects/sudoku.t)  
