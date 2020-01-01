@@ -4,7 +4,7 @@
 
 </center>
 
-This page answers frequently asked questions about the [**Sudoku Explainer**](Sudoku.html), a step-by-step Sudoku solver and explainer written in Java 5.
+This page answers frequently asked questions about the [**Sudoku Explainer**](SE121---Sudoku-Explainer), a step-by-step Sudoku solver and explainer written in Java 5.
 
 #### Related pages
 
