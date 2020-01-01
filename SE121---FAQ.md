@@ -10,7 +10,8 @@ This page answers frequently asked questions about the [**Sudoku Explainer**](Su
 
 [**Sudoku Explainer** - the step-by-step Sudoku solver](Sudoku.html)  
 [Some interesting Sudokus for exploring the solving techniques](InterestingSudokus.html)  
-[Equivalence between Naked Sets, Hidden Sets and Fishy patterns](SudokuEquiv.html)  
+[Equivalence between Naked Sets, Hidden Sets and Fishy patterns](SE121---Equivalence-between-Naked-Sets,-Hidden-Sets-and-Fishy-patterns
+)  
 [Sudoku on **Wikipedia** - The free encyclopedia](http://en.wikipedia.org/wiki/Sudoku)  
 [**Sudoku Susser** - another Sudoku solver](http://www.madoverlord.com/projects/sudoku.t)  
 [**Sudoku Assistant/Solver** - another Sudoku solver (in Javascript)](http://www.stolaf.edu/people/hansonr/sudoku/)  
