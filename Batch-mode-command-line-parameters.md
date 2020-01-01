@@ -41,15 +41,15 @@ OPTIONS
                              1=Apply all available hints that have the lowest rating
                              2=Apply all available hints with rating lower than maximum puzzle rating
   -c, --isNC=N
-  	  Control Non-Consecutive constraints 0: disable (default)
-  	                                      1: NC (1,9 not included)
-  	                                      2: NC+ (1,9 included)
+      Control Non-Consecutive constraints 0: disable (default)
+                                          1: NC (1,9 not included)
+                                          2: NC+ (1,9 included)
   -d, --diamond
       Terminate rating if the puzzle is not a diamond.
   -D, --isDG=N
-  	  Enable/disable Disjoint Group constraints. 0:disable (default), 1:enabled
+      Enable/disable Disjoint Group constraints. 0:disable (default), 1:enabled
   -E, --isCD=N
-  	  Enable/disable Center Dot group constraints. 0:disable (default), 1:enabled
+      Enable/disable Center Dot group constraints. 0:disable (default), 1:enabled
   -f, --format=FORMAT
       Format the output for each input puzzle according to FORMAT.  Format
       conversion are %CHARACTER; all other characters are output unchanged.
@@ -84,7 +84,7 @@ OPTIONS
             rating of the methods leading to the first candidate elimination. (F)
         %%  The % character.
   -G, --islkSudokuBUG=N
-  	  Fix to BUG algorithm by lkSudoku. 0=disabled	1=enabled (default)
+      Fix to BUG algorithm by lkSudoku. 0=disabled  1=enabled (default)
   -h, --html
       List detailed info in html.
   -i, --input=FILE
@@ -92,29 +92,29 @@ OPTIONS
       operands are treated as 81-character puzzle strings.  If no operands are
       specified then the standard input is read.
   -k, --isAntiKing=N
-  	  Enable/disable Anti-King constraints. 0:disable (default), 1:enabled
+      Enable/disable Anti-King constraints. 0:disable (default), 1:enabled
   -K, --isAsterisk=N
-  	  Enable/disable Asterisk group constraints. 0:disable (default), 1:enabled
+      Enable/disable Asterisk group constraints. 0:disable (default), 1:enabled
   -m, --man
       List detailed info in displayed man page form.
   -n, --isAntiKnight=N
-  	  Enable/disable Anti-kNight constraints. 0:disable (default), 1:enabled
+      Enable/disable Anti-kNight constraints. 0:disable (default), 1:enabled
   -N, --revisedRating=N
       Revised rating scheme. Default 0=disabled. 1=enabled
   -o, --output=FILE
       Write output to FILE instead of the standard output.
   -O, --isToroidal=N
-  	  Enable/disable Toroidal board. 0:disable (default), 1:enabled
+      Enable/disable Toroidal board. 0:disable (default), 1:enabled
   -p, --pearl
       Terminate rating if the puzzle is not a pearl.
   -P, --FCPlus=N
-  	  Control non-trivial implications in FC+ and nested chains	0:default (similar to SE121)
-                                                                        1:More techniques added
-                                                                        2:More techniques added
+      Control non-trivial implications in FC+ and nested chains 0:default (similar to SE121)
+                                                                1:More techniques added
+                                                                2:More techniques added
   -Q, --isBlocks=N
-  	  Enable/disable block(box) constraints. 0:disable (For Latin Square), 1:enabled (default)
+      Enable/disable block(box) constraints. 0:disable (For Latin Square), 1:enabled (default)
   -R, --isGirandola=N
-  	  Enable/disable Girandola group constraints. 0:disable (default), 1:enabled
+      Enable/disable Girandola group constraints. 0:disable (default), 1:enabled
   -s, --start=FORMAT
       Format the output before each puzzle according to FORMAT. Default is empty.
   -S, --showArguments
@@ -124,7 +124,7 @@ OPTIONS
   -T, --totalTime
       The time required to process all puzzles parsed to standard output
   -U, --islkSudokuURUL=NAME
-      Fix to UR and UL algorithm by lkSudoku. 0=disabled	1=enabled (default)
+      Fix to UR and UL algorithm by lkSudoku. 0=disabled    1=enabled (default)
   -~, --techs=TECHSTRING
       Specific techniques only, set which techniques to use
       the techniques string TECHSTRING is a string consisting of the letters '0' and '1',
