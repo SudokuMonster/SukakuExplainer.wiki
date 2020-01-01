@@ -38,7 +38,7 @@ The **Sudoku Explainer** is a Sudoku solver written in Java. It explains how to 
 #### Related pages
 
 [Some interesting Sudokus for exploring the solving techniques](InterestingSudokus.html)  
-[Sudoku Explainer FAQ](FAQ.html)  
+[Sudoku Explainer FAQ](SE121---FAQ)  
 [Equivalence between Naked Sets, Hidden Sets and Fishy patterns](SE121---Equivalence-between-Naked-Sets,-Hidden-Sets-and-Fishy-patterns)  
 [Sudoku on **Wikipedia** - The free encyclopedia](http://en.wikipedia.org/wiki/Sudoku)  
 [**Sudoku Susser** - another Sudoku solver](http://www.madoverlord.com/projects/sudoku.t)  
