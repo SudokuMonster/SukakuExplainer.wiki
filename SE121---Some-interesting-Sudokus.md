@@ -4,9 +4,9 @@
 
 </center>
 
-In this page, you will find some interesting Sudokus. "Interesting" in the sense they require rare (and usually difficult) solving techniques. The Sudokus are given in a "computer-friendly" form, which can be cut and pasted in most existing Sudoku solvers, such as the **[Sudoku Explainer](Sudoku.html)**. The Sudokus are classified by the hardest solving techniques required to solve them.
+In this page, you will find some interesting Sudokus. "Interesting" in the sense they require rare (and usually difficult) solving techniques. The Sudokus are given in a "computer-friendly" form, which can be cut and pasted in most existing Sudoku solvers, such as the **[Sudoku Explainer](SE121---Sudoku-Explainer)**. The Sudokus are classified by the hardest solving techniques required to solve them.
 
-This page **is not** an explanation of the solving techniques, but rather a collection of Sudokus intended to explore various solving techniques. Because solving techniques are not explained there, it is advised, whenever you get stuck, to solve these Sudokus with a computer solver that explains each solving step, such as the [Sudoku Explainer](Sudoku.html).
+This page **is not** an explanation of the solving techniques, but rather a collection of Sudokus intended to explore various solving techniques. Because solving techniques are not explained there, it is advised, whenever you get stuck, to solve these Sudokus with a computer solver that explains each solving step, such as the [Sudoku Explainer](SE121---Sudoku-Explainer).
 
 ### Content
 
@@ -45,9 +45,9 @@ This page **is not** an explanation of the solving techniques, but rather a coll
 
 How many Sudoku solving techniques are there? five? six? no! A more correct answer would be **more than 20**. And nearly no single technique can solve all Sudokus, meaning that they are all potentially useful for some Sudoku. The bad news is that 10% of these solving techniques already allow you to solve 90% of all Sudokus one can find in newspapers and books. In this collection, you will find various Sudokus requiring the remaining 90% of the solving techniques, that is, the really interesting ones.
 
-Apart from the hidden single and naked single solving techniques (the easiest ones), all the other solving techniques can usually only be applied when all possible candidates of every empty cell have been written out in small digits, as with the [Sudoku Explainer](Sudoku.html). (I say "usually" because some techniques can in some simple cases be applied without writing candidates). The reason is that these techniques usually do not allow you to place a value in a cell, but just to exclude some values from one or more cells that are still empty.
+Apart from the hidden single and naked single solving techniques (the easiest ones), all the other solving techniques can usually only be applied when all possible candidates of every empty cell have been written out in small digits, as with the [Sudoku Explainer](SE121---Sudoku-Explainer). (I say "usually" because some techniques can in some simple cases be applied without writing candidates). The reason is that these techniques usually do not allow you to place a value in a cell, but just to exclude some values from one or more cells that are still empty.
 
-The following Sudokus are the two I found that require the largest number of _different_ solving techniques (except forcing chains). They are a good start to get a quick overview of the state of the art in Sudoku solving techniques. The [Sudoku Explainer](Sudoku.html) can be used to get a step-by-step explanation of the solving steps. Note that these two Sudokus are difficult Sudokus (more difficult than most "diabolical" Sudokus one can find in newspapers), but still far from the hardest known Sudokus.
+The following Sudokus are the two I found that require the largest number of _different_ solving techniques (except forcing chains). They are a good start to get a quick overview of the state of the art in Sudoku solving techniques. The [Sudoku Explainer](SE121---Sudoku-Explainer) can be used to get a step-by-step explanation of the solving steps. Note that these two Sudokus are difficult Sudokus (more difficult than most "diabolical" Sudokus one can find in newspapers), but still far from the hardest known Sudokus.
 
 <table>
 
@@ -2036,7 +2036,7 @@ Aligned Pair Exclusions are between what we can consider as logical or brute-for
 
 </table>
 
-The Aligned Pair Exclusion technique can be extended to any number of cells. The [Sudoku Explainer](Sudoku.html) only implements Aligned Pair Exclusions and Aligned Triplet Exclusions (3 cells). Higher versions are usually not really simpler than equivalent Forcing Chains.
+The Aligned Pair Exclusion technique can be extended to any number of cells. The [Sudoku Explainer](SE121---Sudoku-Explainer) only implements Aligned Pair Exclusions and Aligned Triplet Exclusions (3 cells). Higher versions are usually not really simpler than equivalent Forcing Chains.
 
 The following ones require Aligned Triplet Exclusions:
 
@@ -2103,7 +2103,7 @@ The following ones require Aligned Triplet Exclusions:
 
 ## <a name="Chains">Forcing Chains</a>
 
-Forcing chains are not pleasant solving techniques to use when solving a Sudoku by hand. While these solving techniques are still more elegant, and more "logical" than a brute-force search, they are less elegant (and much more difficult) than all other solving techniques and are often considered as a form of "trial and error". The [Sudoku Explainer](Sudoku.html) classifies all forcing chains into various categories, from the simplest to the hardest. Simpler chains usually exhibit some patterns, and feel "more logical". Harder chains are less elegant and closer to brute-force searching. The simplest form of forcing chain, the XY-Wing, is usually not considered as such.
+Forcing chains are not pleasant solving techniques to use when solving a Sudoku by hand. While these solving techniques are still more elegant, and more "logical" than a brute-force search, they are less elegant (and much more difficult) than all other solving techniques and are often considered as a form of "trial and error". The [Sudoku Explainer](SE121---Sudoku-Explainer) classifies all forcing chains into various categories, from the simplest to the hardest. Simpler chains usually exhibit some patterns, and feel "more logical". Harder chains are less elegant and closer to brute-force searching. The simplest form of forcing chain, the XY-Wing, is usually not considered as such.
 
 When considering all possible Sudokus, the ones requiring forcing chains to solve are not very frequent, but still more frequent than Sudokus requiring rare patterns such as hidden quads, naked quads or jellyfishes. But these Sudokus nearly never occur in newspapers and books because they are usually considered to be too hard to solve by hand.
 
