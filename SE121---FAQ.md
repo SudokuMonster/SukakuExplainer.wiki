@@ -145,13 +145,13 @@ The Sudoku generator uses the following levels:
 *   **Fiendish**: difficulty 2.6 to 6.0 (can only be solved by writing down candidates, but does not require Forcing Chains)
 *   **Diabolical**: difficulty 6.2 or more (can only be solved with Forcing Chains)
 
-Note that many solvers and generators place Naked Single before Direct Pointing, Direct Claiming and Direct Hidden Pairs, unlike the [Sudoku Explainer](Sudoku.html).
+Note that many solvers and generators place Naked Single before Direct Pointing, Direct Claiming and Direct Hidden Pairs, unlike the [Sudoku Explainer](SE121---Sudoku-Explainer).
 
 ### Isn't it trivial to solve a Sudoku using a computer?
 
 Yes it is! A backtracking algorithm, also called "brute-force" solver, can solve _any_ Sudoku in less than a second on today's computers. This algorithm is used by the "Solve" menu of the Sudoku Explainer to quickly show the solution. The goal of the Sudoku Explainer is not just to solve a Sudoku, but to explain each solving step. This implies that only techniques that match the way a human solves a Sudoku, and that can be explained, are implemented. Solving all Sudokus using such techniques only is a much more challenging task. See above the question "Can the Sudoku Explainer really solve all Sudokus?".
 
-### Why does the Sudoku Explainer not look like the [screenshot](Sudoku.html) on my computer ?
+### Why does the Sudoku Explainer not look like the [screenshot](SE121---Sudoku-Explainer) on my computer ?
 
 The Sudoku Explainer allows you to change its appearance, or "look & feel". By default, the Sudoku Explainer uses the appearance that matches the appearance of other applications. To change the appearance, use the menu **Options** -> **Look & Feel**. The screenshot has been taken with the **Metal** look & feel.
 
