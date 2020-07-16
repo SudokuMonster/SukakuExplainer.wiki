@@ -43,7 +43,8 @@
 9.9-10.9: Dynamic Forcing Chains(+Forcing Chains) (common 10.2-10.7;
           rare 10.1 and 10.8(10.9?); ultra rare 9.9-10.0)
 10.8-11.5?: Dynamic Forcing Chains(+Multiple Forcing Chains)
-11.4-11.9: Dynamic Forcing Chains(+Dynamic Forcing Chains) 12.0-12.7(Pencilmarks)
+11.4-11.9: Dynamic Forcing Chains(+Dynamic Forcing Chains)
+12.0-12.7: Dynamic Forcing Chains(+Dynamic Forcing Chains) in Pencilmark Sudoku
 ```
 # Details
 Difficulty ratings are represented by a positive number rounded to the tenths digit.
