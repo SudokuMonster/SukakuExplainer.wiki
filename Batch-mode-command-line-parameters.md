@@ -44,6 +44,8 @@ OPTIONS
       Control Non-Consecutive constraints 0: disable (default)
                                           1: NC (1,9 not included)
                                           2: NC+ (1,9 included)
+                                          3: FNC (1,9 not included)
+                                          4: FNC+ (1,9 included)
   -d, --diamond
       Terminate rating if the puzzle is not a diamond.
   -D, --isDG=N
@@ -162,7 +164,7 @@ EXAMPLES
 
   To use Sukaku Explainer to rate puzzles similar to Sudoku Explainer v1.2.1:
   java.exe -Xrs -Xmx500m -cp SukakuExplainer.jar diuf.sudoku.test.serate
---techs=11111111010111011011011011000101001111111 -U0 -G0 -t0 --format="%g ED=%r/%p/%d" 
+--techs=1111000011010111011011011011000010100010111111 -U0 -G0 -t0 --format="%g ED=%r/%p/%d" 
 --input=puzzles.txt --output=puzzles.rated.txt
 
 
@@ -173,7 +175,7 @@ SEE ALSO
   
 
 IMPLEMENTATION
-  version     serate 1.15.12 (Sukaku Explainer) 2020-01-02
+  version     serate 1.17.7 (Sukaku Explainer) 2020-07-15
   author      Nicolas Juillerat
   copyright   Copyright (c) 2006-2020 Nicolas Juillerat
   license     Lesser General Public License (LGPL)
