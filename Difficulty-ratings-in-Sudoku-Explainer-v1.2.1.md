@@ -25,9 +25,9 @@
 7.6-8.1: Nishio (common 7.6 and 7.8; semi-rare 7.7 and 7.9; rare 8.0-8.1)
 8.2-8.7: Cell/Region Forcing Chains (common 8.2-8.5 (8.2 only for region); rare 8.6-8.7)
 8.8-9.6: Dynamic Forcing Chains (common 8.8-9.4; rare 8.7 and 9.5(9.6?))
-9.1-10.1: Dynamic Forcing Chains(+) (comon 9.4-10.1; rare 9.3 and 10.2; ?9.1-9.2)
-9.9-10.9: Dynamic Forcing Chains(+Forcing Chains) (common 10.2-10.7;
-          rare 10.1 and 10.8(10.9?); ultra rare 9.9-10.0)
+9.1-10.1: Dynamic Forcing Chains(+) (common 9.4-10.1; rare 9.3 and 10.2; ?9.1-9.2)
+9.9-11.0: Dynamic Forcing Chains(+Forcing Chains) (common 10.2-10.7;
+          rare 10.1 and 10.8 - 11.0; ultra rare 9.9-10.0)
 10.8-11.5?: Dynamic Forcing Chains(+Multiple Forcing Chains) 
 11.4-11.9: Dynamic Forcing Chains(+Dynamic Forcing Chains) 12.0-12.7(Pencilmarks)
 ```
